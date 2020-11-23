@@ -1,0 +1,19 @@
+# Friday Meeting 2020-11-20 (held Monday 2020-11-23)
+
+## Learning-writing assignment
+Prepare introduction of MSc project section explaining structural variations explaining:
+* Definition of Structural Variations
+* Types of Structural Variations
+* Tools to detect the different signatures for structural variations (we start with Dolly but based on the literature review you did before we probably will add more to have at least one software using each different kind of signature available from short read data).
+
+This article is a good starting point.
+https://www.frontiersin.org/articles/10.3389/fbioe.2015.00092/full
+
+## Todo list
+* Ask Renaud to hold tutorial for Nextflow on Planetsmasher --> He is busy for the next three weeks, I will check with Julie if we have something Planetsmasher specific and Renaud also recommends the Nextflow documentation which includes basic concepts and first script.
+* Use Github wiki for learning notes.
+* Evaluate, do we need to mark duplicates with Picard?
+
+
+## Other points
+* Bedtools provide the tool to turn BAM to BEd: https://bedtools.readthedocs.io/en/latest/content/tools/bamtobed.html
