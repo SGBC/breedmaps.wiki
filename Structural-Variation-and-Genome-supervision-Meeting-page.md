@@ -1,5 +1,10 @@
 # Friday Meeting 2020-11-20 (held Monday 2020-11-23)
 
+## Todo list
+* Schedule meeting with Ajith (Tomas)
+* Finishing the writing assignment (both)
+* See if you can get a Nextflow pipeline working, and put the code on Github
+
 ## Learning-writing assignment
 Prepare introduction of MSc project section explaining structural variations explaining:
 * Definition of Structural Variations
