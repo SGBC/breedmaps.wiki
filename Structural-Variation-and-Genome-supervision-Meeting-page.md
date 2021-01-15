@@ -1,3 +1,8 @@
+# Friday Meeting 2020-01-15
+Objectives for 2020-01-29:
+Write introduction describing the structural variations we may encounter.
+Write materials and methods on how Delly and (if necessary) other software find them.
+
 # Friday Meeting 2020-12-04 (held Monday 2020-11-23)
 Three things to do for next week:
 
