@@ -1,3 +1,5 @@
+
+
 # Extra meeting 2021-01-25
 
 To do list before the meeting:
@@ -10,6 +12,7 @@ Jenny
 
 Phanindra and Bala
 - Continue working to verify software works and put Nextflow scripts on Github.
+- Location of files: /proj/breedmap/results/variant_calling
 
 
 # Friday Meeting 2020-01-15
