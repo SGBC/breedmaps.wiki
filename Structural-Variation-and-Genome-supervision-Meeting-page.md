@@ -12,7 +12,8 @@ Jenny
 
 Phanindra and Bala
 - Continue working to verify software works and put Nextflow scripts on Github.
-- Location of files: /proj/breedmap/results/variant_calling
+- Location of files: /proj/breedmap/results
+- Aligned reads, VCF files, markedup-files are seperately stored in their respective folders.
 
 
 # Friday Meeting 2020-01-15
@@ -34,7 +35,7 @@ Three things to do for next week:
 Prepare introduction of MSc project section explaining structural variations explaining:
 * Definition of Structural Variations
 * Types of Structural Variations
-* Tools to detect the different signatures for structural variations (we start with Dolly but based on the literature review you did before we probably will add more to have at least one software using each different kind of signature available from short read data).
+* Tools to detect the different signatures for structural variations (we start with Delly but based on the literature review you did before we probably will add more to have at least one software using each different kind of signature available from short read data).
 
 This article is a good starting point.
 https://www.frontiersin.org/articles/10.3389/fbioe.2015.00092/full
