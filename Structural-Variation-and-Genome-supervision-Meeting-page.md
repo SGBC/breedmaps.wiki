@@ -1,3 +1,17 @@
+# Extra meeting 2021-01-25
+
+To do list before the meeting:
+
+Tomas
+- Ensure Jenny got an account.
+
+Jenny
+- Read the material on Breedmaps, graph genome sand Nextflow.
+
+Phanindra and Bala
+- Continue working to verify software works and put Nextflow scripts on Github.
+
+
 # Friday Meeting 2020-01-15
 Objectives for 2020-01-29:
 Write introduction describing the structural variations we may encounter.
