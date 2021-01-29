@@ -10,3 +10,8 @@ The current pipeline can only produce the variant calling format for the aligned
 - If the pipeline is stopped because of any error/warning, after fixing the error run this command to resume the pipeline "/.nextflow run main.nf -resume".
   instead of running the whole process again.
 - The output files are located in the folders specified in the pipeline.
+This is just a basic idea for the implementation of the pipeline.
+- Run the pipeline using the QSUB job scheduler. Depending on the requirement, adjust the parameters inside "run_nf_breedmap.sh". 
+- And use this command "qsub run_nf_breedmap.sh " to execute the job.
+- Go to the current working directory and check the log files for the status of the job.
+- or qstat for checking the status.
