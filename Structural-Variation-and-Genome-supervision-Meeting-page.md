@@ -1,4 +1,14 @@
+# Meeting 2021-02-05
 
+Tomas
+--Talk to Maulik
+--Compile some interesting software
+
+Jenny
+--Got Gallo working, will prepare a small presentation for next week. 
+
+Bala and Phanindra
+-- Got 4 VCF files and 20 mapped BAMfiles, currently delayed by Delly not running.
 
 # Extra meeting 2021-01-25
 
