@@ -22,7 +22,7 @@ Jenny
 
 Phanindra and Bala
 - Continue working to verify software works and put Nextflow scripts on Github.
-- Location of files: /proj/breedmap/results
+- Location of files: /proj/breedmap/NOBACKUP/results
 - Aligned reads, VCF files, markedup-files are seperately stored in their respective folders.
 
 
