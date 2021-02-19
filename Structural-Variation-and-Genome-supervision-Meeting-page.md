@@ -1,3 +1,13 @@
+# Meeting 2021-02-019
+Tomas
+--Still needs to do a small course to introduce the subject.
+--Meeting on 2021-03-05 needs to be schedule at 12:00.
+
+Phanindra
+--Reading a lot of papers.
+
+Jenny
+
 # Meeting 2021-02-05
 
 Tomas
