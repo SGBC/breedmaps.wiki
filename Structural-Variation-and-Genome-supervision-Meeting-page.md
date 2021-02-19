@@ -1,4 +1,4 @@
-# Meeting 2021-02-019
+# Meeting 2021-02-19
 Tomas
 --Still needs to do a small course to introduce the subject.
 --Meeting on 2021-03-05 needs to be schedule at 12:00.
@@ -7,6 +7,7 @@ Phanindra
 --Reading a lot of papers.
 
 Jenny
+-- Working on summarizing all vcf files. Looking at SURVIVOR in python. Will work on verifying SURVIVOR result
 
 # Meeting 2021-02-05
 
