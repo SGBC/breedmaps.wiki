@@ -1,3 +1,15 @@
+# Meeting 2021-02-26
+Tomas
+-- Still needs to do a small course to introduce the subject. My sincere apologies
+-- Meeting on 2021-03-05 needs to be schedule at 12:00.
+-- Got questions about Delly
+
+Phanindra
+-- Spoke to Renee, he will sort it out
+
+Jenny
+
+
 # Meeting 2021-02-19
 Tomas
 --Still needs to do a small course to introduce the subject.
