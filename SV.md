@@ -8,7 +8,7 @@
 
 # SVcallers 
 - {Manta, BREAKDANCER, Delly, CNVnator, ABySS, HipSTR74, Pindel }
-- These are the above potential SV callers that can be used in the future for VCF evaluation.
+- These are the potential SV callers that may be used in the future for VCF evaluation.
 # Note
 - Prior to any structural variant discovery you should therefore evaluate the quality of the data such as the percentage of mapped reads, singletons, 
   duplicates, properly paired reads, and the insert size & coverage distributions. 
