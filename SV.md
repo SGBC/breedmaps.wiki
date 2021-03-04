@@ -12,4 +12,4 @@
 # Note
 - Prior to any structural variant discovery you should therefore evaluate the quality of the data such as the percentage of mapped reads, singletons, 
   duplicates, properly paired reads, and the insert size & coverage distributions. 
-- This can be done by tools such as "AlignmentSummaryMetrics" in GATK etc.
+- This can be done by tools such as "AlignmentSummaryMetrics" in Picard etc.
