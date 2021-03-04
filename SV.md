@@ -7,7 +7,7 @@
 - grep -c -w "IMPRECISE" BTA126_L1_SV.vcf # viceversa
 
 # SVcallers 
-- {Manta, BREAKDANCER, Delly, CNVnator, ABySS, HipSTR74, Pindel }
+- {Manta, BREAKDANCER, Delly, CNVnator, ABySS, HipSTR, Pindel }
 - These are the potential SV callers that may be used in the future for VCF evaluation.
 # Note
 - Prior to any structural variant discovery you should therefore evaluate the quality of the data such as the percentage of mapped reads, singletons, 
