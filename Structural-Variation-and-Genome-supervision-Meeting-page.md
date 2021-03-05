@@ -1,3 +1,24 @@
+# Meeting 2021-03-05
+Tomas
+
+Phanindra
+
+Bala
+
+Jenny
+-- Breakpoint notation is a problem (https://bioconductor.org/packages/devel/bioc/vignettes/StructuralVariantAnnotation/inst/doc/vignettes.html
+
+Lars
+-- Feedback Explain where the reference feedback comes from. Do a simulation study to verify that the pipeline works, keep a perspective on size of genome. 
+
+Tomas
+--Feedback, put a data science perspective. How is our data distributed compared to other research and "gold standard" ONT. Also explain Workflow managements importance and our messy use of software. 
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6057526/
+https://rdrr.io/bioc/RSVSim/man/simulateSV.html
+
+
+
 # Meeting 2021-02-26
 Tomas
 -- Still needs to do a small course to introduce the subject. My sincere apologies
