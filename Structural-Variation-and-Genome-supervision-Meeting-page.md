@@ -7,12 +7,14 @@ Phanindra
 Working on SVs 
 Will upload Nextflow
 Will get genome alignments for Ajith
+Will ask Fernando about files and what has been done to them.
 Then two more folders 9 in this, 
 Reminder: If it is Bos Taurus it is probably SRB and RDC is just English for SRB.
 
 Jenny
 The huge inversion is kind of sus
 Summary statistics are questionable, will do a short literature study on distribution of SVs to expect.
+Will check best practice for when to join datasets.
 
 # Meeting 2021-03-05
 Tomas
