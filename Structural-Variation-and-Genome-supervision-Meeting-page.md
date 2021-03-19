@@ -12,7 +12,7 @@ Reminder: If it is Bos Taurus it is probably SRB and RDC is just English for SRB
 
 Jenny
 The huge inversion is kind of sus
-Summary statistics are questionable.
+Summary statistics are questionable, will do a short literature study on distribution of SVs to expect.
 
 # Meeting 2021-03-05
 Tomas
