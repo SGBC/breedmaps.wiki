@@ -1,3 +1,19 @@
+# Meeting 2021-03-19
+Tomas
+Will send Breedmaps proposal and Formas feedback, next week talk about how to revise the application
+Will ask Marcus for Password. 
+
+Phanindra
+Working on SVs 
+Will upload Nextflow
+Will get genome alignments for Ajith
+Then two more folders 9 in this, 
+Reminder: If it is Bos Taurus it is probably SRB and RDC is just English for SRB.
+
+Jenny
+The huge inversion is kind of sus
+Summary statistics are questionable.
+
 # Meeting 2021-03-05
 Tomas
 
