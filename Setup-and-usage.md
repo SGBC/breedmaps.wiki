@@ -8,7 +8,7 @@ NEXTFLOW
 ## This repository can be cloned and then scripts can be used
 ## Download nextflow 
 
-#Variant calling(Structural variations)
+# Variant calling(Structural variations)
 In main.nf we have all the required processes for the creation of the VCF file(example.vcf)
 
 PLANETSMASHER:
